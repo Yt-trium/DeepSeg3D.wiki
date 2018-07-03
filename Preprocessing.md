@@ -5,7 +5,7 @@ Now that we have a dataset in the right format (NIFTI), we still have some prepr
 ## Preprocessing made once and for all
 ### Isotrope images
 
-An isotrope image is an uniform image in all orientations. The original voxel spacing of the images is (0.513393 x 0.513393 x 0.800003) and we want to have something looking like (A x A x A). I choose to take the minimum value as A so my voxel spacing is (0.513393 x 0.513393 x 0.513393).
+An isotrope image is an uniform image in all orientations. The original voxel spacing of the images is (0.513393 x 0.513393 x 0.800003) and we want to have something looking like (A x A x A). I choose to take the minimum rounded value as A so my voxel spacing is (0.5 x 0.5 x 0.5).
 
 You can use the script isotrope located in the tools folder which is using DIPY.
 
