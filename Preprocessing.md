@@ -9,12 +9,12 @@ An isotrope image is an uniform image in all orientations. The original voxel sp
 
 You can use the script isotrope located in the tools folder which is using DIPY.
 
-> python3 tools/isotrope.py ../Datasets/Bullitt ../Datasets/Bullitt_isotrope
+> python3 tools/isotrope.py ../Datasets/Bullitt ../Datasets/Bullitt_Isotrope
 
 The value of each voxel is an uint16 with a value between 0 and 1323.  
 log<sub>2</sub>(1323) = 10.36 so we need at least 11 bits per voxel.  
 The original image size is 448 x 448 x 128.  
-The isotrope image size is 448 x 448 x 199.  
+The isotrope image size is 460 x 460 x 205.  
 
 ## Preprocessing made at runtime
 
