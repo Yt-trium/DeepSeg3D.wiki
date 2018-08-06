@@ -16,3 +16,6 @@ Nohup :
 Examples :  
 * `CUDA_VISIBLE_DEVICES=0,1 nohup python3 DeepSeg3D.py ./config.txt &`
 * `CUDA_VISIBLE_DEVICES=2,3 nohup python3 DeepSeg3D.py ./config.txt model-XXX.h5 &`
+
+Remove 90% of saved models in logs folders
+* `rm ./logs*/model-[0-9][0-9][1-9]*`
