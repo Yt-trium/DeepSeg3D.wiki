@@ -18,4 +18,9 @@ The isotrope image size is 460 x 460 x 205.
 
 ## Preprocessing made at runtime
 
-### Intensity normalization and projection
+### Standardization
+
+We apply feature standardization to the train, test and validation images.
+Feature standardization makes the values of each feature in the data have zero-mean (when subtracting the mean in the numerator) and unit-variance.
+
+More information on [**feature scaling**](https://en.wikipedia.org/wiki/Feature_scaling).
