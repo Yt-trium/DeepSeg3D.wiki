@@ -9,3 +9,5 @@ You can also use the Bullitt_Isotrope_light_mult32. It use a voxel spacing (1.02
 
 Compressed version (7z single file) : [DOWNLOAD](https://mega.nz/#!yDIkSKha!wkq1Ow6wVQXAmryOKVFNP6L9yIYN4CEt38c7uEmEerM)  
 All the files : [DOWNLOAD](https://mega.nz/#F!7GYg0Yza!HeLz-rYIW28jY9D7_40HyA)
+
+Then you can see the application [configuration](https://github.com/Yt-trium/DeepSeg3D/wiki/Configuration) and [usage](https://github.com/Yt-trium/DeepSeg3D/wiki/Usage).
