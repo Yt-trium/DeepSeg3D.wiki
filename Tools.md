@@ -21,12 +21,18 @@ Average precision score with Prediction 0.47484733206912355
 Average precision score with Raw Input 0.24825881023935145  
 
 * isotrope.py  
-
+See more information on [Preprocessing](https://github.com/Yt-trium/DeepSeg3D/wiki/Preprocessing) page.
 
 * log_analyzer.py  
+Analyse training.log file to see the metrics with graphics.  
+Example on a training :  
+![log analyzer](https://github.com/Yt-trium/DeepSeg3D/wiki/images/log_analyzer.png)
 
 * mha_to_nii.py  
+Convert mha file to nii file.
 
 * prediction_mixer.py   
+Mix predictions to create a new one (operations : max/min/avg)
 
 * shrink.py  
+Resize NIFTI files with "max pooling" method
