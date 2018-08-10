@@ -15,12 +15,12 @@ This experimentation aims to highlighting the advantages and disadvantages of th
 ### Results
 #### Patchs (64 x 64 x 64)
 
-patch_size_x = 64
-patch_size_y = 64
-patch_size_z = 64
-batch_size = 2
-steps_per_epoch = 500
-epochs = 100
+patch_size_x = 64  
+patch_size_y = 64  
+patch_size_z = 64  
+batch_size = 2  
+steps_per_epoch = 500  
+epochs = 100  
 
 | Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
@@ -31,12 +31,12 @@ epochs = 100
 
 #### Full images (224 x 224 x 96)
 
-patch_size_x = 224
-patch_size_y = 224
-patch_size_z = 96
-batch_size = 1
-steps_per_epoch = 500
-epochs = 100
+patch_size_x = 224  
+patch_size_y = 224  
+patch_size_z = 96  
+batch_size = 1  
+steps_per_epoch = 500  
+epochs = 100  
 
 | Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction loss coef |
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
