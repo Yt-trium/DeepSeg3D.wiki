@@ -3,6 +3,7 @@
   * [Configuration](https://github.com/Yt-trium/DeepSeg3D/wiki/Configuration)
   * [Usage](https://github.com/Yt-trium/DeepSeg3D/wiki/Usage)
   * [Models](https://github.com/Yt-trium/DeepSeg3D/wiki/Models)
+* [Experimentations](https://github.com/Yt-trium/DeepSeg3D/wiki/Experimentations)
 * Dataset
   * [Dataset](https://github.com/Yt-trium/DeepSeg3D/wiki/Dataset)
   * [Preprocessing](https://github.com/Yt-trium/DeepSeg3D/wiki/Preprocessing)
