@@ -24,7 +24,9 @@ This experimentation aims to highlighting the advantages and disadvantages of th
 
 #### Full images (224 x 224 x 96)
 
-* DFT (Default : unet_exp_1 with default parameters)
-* DFZ (Double Filter Size : filters_mult = 2)
-* 5KS (5 Kernel Size : change kernel size to (5 x 5 x 5))
-* SPD (SPatial Dropout : use SpatialDropout3D instead of Dropout)
+| Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice |
+|-------|---------------------|-----------------------|-----------------------|----------------------------|
+|  DFT  |                     |                       |                       |                            |
+|  DFZ  |                     |                       |                       |                            |
+|  5KS  |                     |                       |                       |                            |
+|  SPD  |                     |                       |                       |                            |
