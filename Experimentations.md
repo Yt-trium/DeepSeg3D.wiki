@@ -25,9 +25,9 @@ epochs = 100
 | Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
 |  DFT  | 10132 s             | -0.64114              | -0.65603              | 0.63938                         |
-|  DFZ  |                     |                       |                       |                                 |
-|  5KS  |                     |                       |                       |                                 |
-|  SPD  |                     |                       |                       |                                 |
+|  DFZ  | 19329 s             |                       |                       |                                 |
+|  5KS  | 25211 s             |                       |                       |                                 |
+|  SPD  |  9868 s             |                       |                       |                                 |
 
 #### Full images (224 x 224 x 96)
 
