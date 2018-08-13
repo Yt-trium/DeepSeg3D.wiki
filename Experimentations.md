@@ -37,9 +37,9 @@ patch_size_z = 96
 batch_size = 1  
 epochs = 1000  
 
-| Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction loss coef |
-|-------|---------------------|-----------------------|-----------------------|---------------------------------|
-|  DFT  |                     |                       |                       |                                 |
-|  DFZ  |                     |                       |                       |                                 |
-|  5KS  |                     |                       |                       |                                 |
-|  SPD  |                     |                       |                       |                                 |
+| Model | time for 1000 epochs | best model train loss | best model valid loss | best model prediction loss coef |
+|-------|----------------------|-----------------------|-----------------------|---------------------------------|
+|  DFT  |                      |                       |                       |                                 |
+|  DFZ  |                      |                       |                       |                                 |
+|  5KS  |                      |                       |                       |                                 |
+|  SPD  |                      |                       |                       |                                 |
