@@ -35,7 +35,7 @@ patch_size_x = 224
 patch_size_y = 224  
 patch_size_z = 96  
 batch_size = 1  
-epochs = 100  
+epochs = 1000  
 
 | Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction loss coef |
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
