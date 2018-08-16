@@ -32,3 +32,7 @@ epochs = 100
 filters_mult = 4
 
 #### Patchs (64 x 64 x 64) (unet_exp_2)
+
+| Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
+|-------|---------------------|-----------------------|-----------------------|---------------------------------|
+|  DFT  |                     |                       |                       |                                 |
