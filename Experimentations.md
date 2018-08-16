@@ -29,17 +29,5 @@ epochs = 100
 |  5KS  | 25211 s             | -0.64559              | -0.65732              | 0.63030                         |
 |  SPD  |  9868 s             | -0.63552              | -0.65994              | 0.62955                         |
 
-#### Full images (224 x 224 x 96) (unet_exp_2)
-
-patch_size_x = 224  
-patch_size_y = 224  
-patch_size_z = 96  
-batch_size = 1  
-epochs = 1000  
-
-| Model | time for 1000 epochs | best model train loss | best model valid loss | best model prediction loss coef |
-|-------|----------------------|-----------------------|-----------------------|---------------------------------|
-|  DFT  |                      |                       |                       |                                 |
-|  DFZ  |                      |                       |                       |                                 |
-|  5KS  |                      |                       |                       |                                 |
-|  SPD  |                      |                       |                       |                                 |
+filters_mult = 4
+filters_mult = 8
