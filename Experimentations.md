@@ -35,4 +35,4 @@ filters_mult = 4
 
 | Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
-|  DFT  | 10870 s             | -0.64565              | -0.65816              |                                 |
+|  DFT  | 10870 s             | -0.64565              | -0.65816              | 0.63917                         |
