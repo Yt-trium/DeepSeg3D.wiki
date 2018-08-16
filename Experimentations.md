@@ -30,4 +30,5 @@ epochs = 100
 |  SPD  |  9868 s             | -0.63552              | -0.65994              | 0.62955                         |
 
 filters_mult = 4
-filters_mult = 8
+
+#### Patchs (64 x 64 x 64) (unet_exp_2)
