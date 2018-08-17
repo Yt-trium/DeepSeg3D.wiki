@@ -9,6 +9,7 @@ This experimentation aims to highlighting the advantages and disadvantages of th
 ### Model specifications
 * DFT (Default : unet_exp_1 with default parameters)
 * DFZ (Double Filter Size : filters_mult = 2)
+* QFZ (Quadruple Filter Size : filters_mult = 4)
 * 5KS (5 Kernel Size : change kernel size to (5 x 5 x 5))
 * SPD (SPatial Dropout : use SpatialDropout3D instead of Dropout)
 
@@ -26,13 +27,14 @@ epochs = 100
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
 |  DFT  | 10132 s             | -0.64114              | -0.65603              | 0.63938                         |
 |  DFZ  | 19329 s             | -0.66005              | -0.66816              | 0.65519                         |
+|  QFZ  | 53524 s             | -0.68017              | -0.68382              |                                 |
 |  5KS  | 25211 s             | -0.64559              | -0.65732              | 0.63030                         |
 |  SPD  |  9868 s             | -0.63552              | -0.65994              | 0.62955                         |
 
-filters_mult = 4
 
 #### Patchs (64 x 64 x 64) (unet_exp_2)
 
 | Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
 |  DFT  | 10870 s             | -0.64565              | -0.65816              | 0.63917                         |
+|  DFZ  | 21789 s             | -0.66256              | -0.66992              |                                 |
