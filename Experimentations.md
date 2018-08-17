@@ -17,14 +17,17 @@ This experimentation aims to highlighting the advantages and disadvantages of th
 
 ### Results
 
+* train loss and valid loss : on patchs
+* model prediction dice coef : on a full image prediction
+
+#### Patchs (64 x 64 x 64) (unet_exp_1)
+
 patch_size_x = 64  
 patch_size_y = 64  
 patch_size_z = 64  
 batch_size = 2  
 steps_per_epoch = 500  
 epochs = 100  
-
-#### Patchs (64 x 64 x 64) (unet_exp_1)
 
 | Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
@@ -35,6 +38,13 @@ epochs = 100
 |  SPD  |  9868 s             | -0.63552              | -0.65994              | 0.62955                         |
 
 #### Patchs (64 x 64 x 64) (unet_exp_2)
+
+patch_size_x = 64  
+patch_size_y = 64  
+patch_size_z = 64  
+batch_size = 2  
+steps_per_epoch = 500  
+epochs = 100  
 
 | Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
