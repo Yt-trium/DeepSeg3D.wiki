@@ -1,6 +1,7 @@
 # Experimentations
 
-This experimentation use the Bullitt_Isotrope_light_mult32 dataset.
+The experiments use the Bullitt_Isotrope_light_mult32 dataset.  
+The experiments run on a single GTX 1080 8Gb GPU.
 
 ## Unet model parameters and hyperparameter experimentation
 
