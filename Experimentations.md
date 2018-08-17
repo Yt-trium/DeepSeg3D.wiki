@@ -38,3 +38,17 @@ epochs = 100
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
 |  DFT  | 10870 s             | -0.64565              | -0.65816              | 0.63917                         |
 |  DFZ  | 21789 s             | -0.66256              | -0.66992              |                                 |
+
+#### Patchs (16 x 16 x 16) (unet_exp_1)
+
+patch_size_x = 16  
+patch_size_y = 16  
+patch_size_z = 16  
+batch_size = 2  
+steps_per_epoch = 1500  
+epochs = 100  
+
+| Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
+|-------|---------------------|-----------------------|-----------------------|---------------------------------|
+|  DFT  |  s             | -0.              | -0.              |                                 |
+|  DFZ  |  s             | -0.              | -0.              |                                 |
