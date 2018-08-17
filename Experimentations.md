@@ -10,6 +10,7 @@ This experimentation aims to highlighting the advantages and disadvantages of th
 * DFT (Default : unet_exp_1 with default parameters)
 * DFZ (Double Filter Size : filters_mult = 2)
 * QFZ (Quadruple Filter Size : filters_mult = 4)
+* OFZ (Octuple Filter Size : filters_mult = 8)
 * 5KS (5 Kernel Size : change kernel size to (5 x 5 x 5))
 * SPD (SPatial Dropout : use SpatialDropout3D instead of Dropout)
 
@@ -53,3 +54,4 @@ epochs = 100
 |  DFT  |  s             | -0.              | -0.              |                                 |
 |  DFZ  |  s             | -0.              | -0.              |                                 |
 |  QFZ  |  s             | -0.              | -0.              |                                 |
+|  OFZ  |  s             | -0.              | -0.              |                                 |
