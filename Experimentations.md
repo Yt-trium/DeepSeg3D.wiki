@@ -14,7 +14,6 @@ This experimentation aims to highlighting the advantages and disadvantages of th
 * SPD (SPatial Dropout : use SpatialDropout3D instead of Dropout)
 
 ### Results
-#### Patchs (64 x 64 x 64) (unet_exp_1)
 
 patch_size_x = 64  
 patch_size_y = 64  
@@ -23,6 +22,8 @@ batch_size = 2
 steps_per_epoch = 500  
 epochs = 100  
 
+#### Patchs (64 x 64 x 64) (unet_exp_1)
+
 | Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
 |-------|---------------------|-----------------------|-----------------------|---------------------------------|
 |  DFT  | 10132 s             | -0.64114              | -0.65603              | 0.63938                         |
@@ -30,7 +31,6 @@ epochs = 100
 |  QFZ  | 53524 s             | -0.68017              | -0.68382              |                                 |
 |  5KS  | 25211 s             | -0.64559              | -0.65732              | 0.63030                         |
 |  SPD  |  9868 s             | -0.63552              | -0.65994              | 0.62955                         |
-
 
 #### Patchs (64 x 64 x 64) (unet_exp_2)
 
