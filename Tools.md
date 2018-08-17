@@ -31,6 +31,9 @@ Example on a training :
 * mha_to_nii.py  
 Convert mha file to nii file.
 
+* model_summary.py
+Load and print a model architecture information using the summary() method from keras model.
+
 * prediction_mixer.py   
 Mix predictions to create a new one (operations : max/min/avg)
 
