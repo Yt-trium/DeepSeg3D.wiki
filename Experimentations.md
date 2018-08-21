@@ -51,6 +51,15 @@ epochs = 100
 |  DFT  | 10870 s             | -0.64565              | -0.65816              | 0.63917                         |
 |  DFZ  | 21789 s             | -0.66256              | -0.66992              | 0.65613                         |
 
+#### Patchs (96 x 96 x 96) (unet_exp_1)
+
+patch_size_x = 96  
+patch_size_y = 96  
+patch_size_z = 96  
+batch_size = 1  
+steps_per_epoch = 500  
+epochs = 100  
+
 #### Patchs (16 x 16 x 16) (unet_exp_1)
 
 patch_size_x = 16  
@@ -65,4 +74,3 @@ epochs = 100
 |  DFT  |  4841 s             | -0.19408              | -0.26721              | 0.54538                         |
 |  DFZ  |  5223 s             | -0.24959              | -0.27506              | 0.54672                         |
 |  QFZ  | 11909 s             | -0.24956              | -0.28085              | 0.56449                         |
-|  OFZ  | 44590 s             |               | -0.              |                                 |
