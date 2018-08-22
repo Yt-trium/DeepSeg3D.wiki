@@ -60,9 +60,9 @@ batch_size = 1
 steps_per_epoch = 500  
 epochs = 100  
 
-| Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |
-|-------|---------------------|-----------------------|-----------------------|---------------------------------|
-|  DFT  | 18207 s             | -0.65676              | -0.66486              | 0.                         |
+| Model | time for 100 epochs | best model train loss | best model valid loss |
+|-------|---------------------|-----------------------|-----------------------|
+|  DFT  | 18207 s             | -0.65676              | -0.66486              |
 
 #### Patchs (16 x 16 x 16) (unet_exp_1)
 
