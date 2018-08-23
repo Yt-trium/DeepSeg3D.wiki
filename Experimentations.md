@@ -78,3 +78,19 @@ epochs = 100
 |  DFT  |  4841 s             | -0.19408              | -0.26721              | 0.54538                         |
 |  DFZ  |  5223 s             | -0.24959              | -0.27506              | 0.54672                         |
 |  QFZ  | 11909 s             | -0.24956              | -0.28085              | 0.56449                         |
+
+#### Patchs (96 x 96 x 96) (unet_exp_4)
+
+The predictions are made with different patchs size : 16 x 16 x 16, 32 x 32 x 32 and 64 x 64 x 64.
+
+patch_size_x = 96  
+patch_size_y = 96  
+patch_size_z = 96  
+batch_size = 1  
+steps_per_epoch = 500  
+epochs = 100  
+
+
+| Model | time for 100 epochs | best model train loss | best model valid loss | patchs 16 | patchs 32 | patchs 64 |
+|-------|---------------------|-----------------------|-----------------------|-----------|-----------|-----------|
+|  DFT  | 54054 s             | -0.68892              | -0.68825              |           |           |           |
