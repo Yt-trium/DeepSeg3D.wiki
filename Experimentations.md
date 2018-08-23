@@ -91,7 +91,6 @@ steps_per_epoch = 500
 epochs = 100  
 
 
-| Model | time for 100 epochs | best model train loss | best model valid loss | best model prediction dice coef |||
-|       |                     |                       |                       | patchs 16 | patchs 32 | patchs 64 |
+| Model | time for 100 epochs | best model train loss | best model valid loss | patchs 16 | patchs 32 | patchs 64 |
 |-------|---------------------|-----------------------|-----------------------|-----------|-----------|-----------|
 |  DFT  | 54054 s             | -0.68892              | -0.68825              |           |           |           |
