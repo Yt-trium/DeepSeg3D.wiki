@@ -81,7 +81,7 @@ epochs = 100
 
 #### Patchs (96 x 96 x 96) (unet_exp_4)
 
-The predictions are made with different patchs size : 16 x 16 x 16, 32 x 32 x 32 and 64 x 64 x 64.
+The predictions are made with different patchs size : 16 x 16 x 16, 32 x 32 x 32, 64 x 64 x 64 ; and with the full image.
 
 patch_size_x = 96  
 patch_size_y = 96  
@@ -91,6 +91,6 @@ steps_per_epoch = 500
 epochs = 100  
 
 
-| Model | time for 100 epochs | best model train loss | best model valid loss | patchs 16 | patchs 32 | patchs 64 |
-|-------|---------------------|-----------------------|-----------------------|-----------|-----------|-----------|
-|  DFT  | 54054 s             | -0.68892              | -0.68825              |  0.63767  |  0.66143  |  0.66382  |
+| Model | time for 100 epochs | best model train loss | best model valid loss | patchs 16 | patchs 32 | patchs 64 | full image |
+|-------|---------------------|-----------------------|-----------------------|-----------|-----------|-----------|-----------|
+|  DFT  | 54054 s             | -0.68892              | -0.68825              |  0.63767  |  0.66143  |  0.66382  |  0.66443  |
